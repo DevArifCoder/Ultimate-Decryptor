@@ -1,0 +1,10 @@
+{
+  "developer_name":  "Md Arif",
+  "brand":           "DevArifCoder",
+  "github":          "https://github.com/DevArifCoder",
+  "instagram":       "https://instagram.com/DevArifCoder",
+  "app_version":     "3.0",
+  "app_name":        "Ultimate Decryptor",
+  "wordlist_path":   "/sdcard/passwords.txt",
+  "secret_key":      "change-this-to-random-string-786"
+}
